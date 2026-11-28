@@ -15,3 +15,4 @@
 *   **Навигация и связь:** Ссылки на социальные сети и Telegram-канал, а также возможность предложить идею через Google Forms.
 
 ### Демонстрация
+![Предпросмотр сайта](https://github.com/absolutexc/Park-ListOk-PSU/blob/main/preview2.png?raw=true)
